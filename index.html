@@ -5,7 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101010">
+<meta name="description" content="NEXTPLAY EVENTS - Sports, Esports and Entertainment">
 <title>NEXTPLAY EVENTS | Official Website</title>
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
 body{background:#101010;color:white;font-family:Arial,sans-serif;line-height:1.6}
@@ -24,7 +26,6 @@ nav a:hover{color:var(--red)}
 .hero h1 span{color:var(--red)}
 .hero p{color:#ccc;font-size:17px;max-width:570px;margin-bottom:30px}
 .btn{display:inline-block;padding:13px 25px;background:var(--red);color:white;text-decoration:none;border-radius:5px;font-weight:bold;margin:5px;border:0;cursor:pointer}
-.btn:hover{background:white;color:black}
 .btn-outline{background:transparent;border:1px solid white}
 section{padding:75px 7%}
 .section-title{text-align:center;margin-bottom:40px}
@@ -52,21 +53,22 @@ footer strong{color:var(--red)}
 .panel h2,.panel h3{margin-bottom:15px}
 .field{width:100%;padding:13px;margin:7px 0 15px;background:#101010;border:1px solid #444;color:white;border-radius:5px}
 .panel label{font-size:13px;color:#ccc}
-.admin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
 .admin-item{background:#252525;padding:15px;margin:10px 0;border-radius:7px;overflow-wrap:anywhere}
-.admin-item button{margin-top:8px}
-.hidden{display:none!important}
+.admin-item img{max-width:100%;max-height:130px;object-fit:contain}
 .status{color:#ffb7bd;margin:10px 0;overflow-wrap:anywhere}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}
 .tabs button{background:#333;color:white;padding:10px;border:0;border-radius:5px;cursor:pointer}
 .tabs button.active{background:var(--red)}
+.hidden{display:none!important}
 @media(max-width:850px){
 nav{display:none;position:absolute;top:65px;left:0;width:100%;background:#151515;flex-direction:column;padding:25px}
 nav.active{display:flex}.menu-btn{display:block}
-.hero{min-height:500px;padding:90px 7%}section{padding:60px 6%}
+.hero{min-height:500px;padding:90px 7%}
+section{padding:60px 6%}
 }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -95,44 +97,72 @@ nav.active{display:flex}.menu-btn{display:block}
 </section>
 
 <section class="about" id="about">
-<div class="section-title"><h2>ABOUT <span>US</span></h2><p>One Brand. Multiple Experiences.</p></div>
+<div class="section-title">
+<h2>ABOUT <span>US</span></h2>
+<p>One Brand. Multiple Experiences.</p>
+</div>
 <p>NEXTPLAY EVENTS is an emerging sports, esports and entertainment event brand built around competition, teamwork and community. From football and cricket tournaments to competitive eFootball gaming, we bring players and fans together through exciting events and memorable experiences.</p>
 </section>
 
 <section id="sports">
-<div class="section-title"><h2>SPORTS <span>DIVISION</span></h2><p>Passion. Competition. Champions.</p></div>
+<div class="section-title">
+<h2>SPORTS <span>DIVISION</span></h2>
+<p>Passion. Competition. Champions.</p>
+</div>
 <div class="cards">
-<div class="card"><div class="emoji">⚽</div><h3>Football Tournaments</h3><p>Competitive football tournaments, team battles and exciting turf events.</p><a href="#events">Explore Events →</a></div>
-<div class="card"><div class="emoji">🏏</div><h3>Cricket Tournaments</h3><p>Cricket competitions, exciting matches and community sporting events.</p><a href="#events">Explore Events →</a></div>
+<div class="card">
+<div class="emoji">⚽</div>
+<h3>Football Tournaments</h3>
+<p>Competitive football tournaments, team battles and exciting turf events.</p>
+<a href="#events">Explore Events →</a>
+</div>
+<div class="card">
+<div class="emoji">🏏</div>
+<h3>Cricket Tournaments</h3>
+<p>Cricket competitions, exciting matches and community sporting events.</p>
+<a href="#events">Explore Events →</a>
+</div>
 </div>
 </section>
 
 <section class="esports" id="esports">
-<div class="section-title"><h2>NEXTPLAY <span>ESPORTS</span></h2><p>Gaming Division of NEXTPLAY EVENTS</p></div>
+<div class="section-title">
+<h2>NEXTPLAY <span>ESPORTS</span></h2>
+<p>Gaming Division of NEXTPLAY EVENTS</p>
+</div>
 <div class="cards">
-<div class="card"><div class="emoji">🎮</div><h3>eFootball PES Community</h3><p>A competitive gaming community bringing eFootball and PES players together.</p></div>
-<div class="card"><div class="emoji">🏆</div><h3>Auction Tournaments</h3><p>Exciting auction-based gaming tournaments, team building and competitive battles.</p></div>
-<div class="card"><div class="emoji">📊</div><h3>Rankings & Results</h3><p>Tournament standings, match results, player performances and rankings.</p></div>
+<div class="card"><div class="emoji">🎮</div><h3>eFootball PES Community</h3><p>Competitive gaming community.</p></div>
+<div class="card"><div class="emoji">🏆</div><h3>Auction Tournaments</h3><p>Auction-based gaming competitions.</p></div>
+<div class="card"><div class="emoji">📊</div><h3>Rankings & Results</h3><p>Standings and player performances.</p></div>
 </div>
 </section>
 
 <section class="events" id="events">
-<div class="section-title"><h2>OUR <span>EVENTS</span></h2><p>Discover the NEXTPLAY experience.</p></div>
+<div class="section-title">
+<h2>OUR <span>EVENTS</span></h2>
+<p>Discover the NEXTPLAY experience.</p>
+</div>
 <div class="cards" id="eventsList">
-<div class="event-box"><h3>⚽ Football Events</h3><p>Tournaments and football competitions.</p></div>
-<div class="event-box"><h3>🏏 Cricket Events</h3><p>Cricket tournaments and sporting action.</p></div>
-<div class="event-box"><h3>🎮 NEXTPLAY ESPORTS</h3><p>eFootball PES community tournaments.</p></div>
+<div class="event-box"><h3>⚽ Football Events</h3></div>
+<div class="event-box"><h3>🏏 Cricket Events</h3></div>
+<div class="event-box"><h3>🎮 NEXTPLAY ESPORTS</h3></div>
 </div>
 </section>
 
 <section id="gallery">
-<div class="section-title"><h2>EVENT <span>GALLERY</span></h2><p>Moments, memories and achievements.</p></div>
+<div class="section-title">
+<h2>EVENT <span>GALLERY</span></h2>
+<p>Moments, memories and achievements.</p>
+</div>
 <div class="gallery-grid" id="galleryList"></div>
 <div id="galleryEmpty" class="gallery-box">📸 Event photographs will appear here.</div>
 </section>
 
 <section class="sponsors" id="sponsors">
-<div class="section-title"><h2>OUR <span>PARTNERS</span></h2><p>Growing together with our partners.</p></div>
+<div class="section-title">
+<h2>OUR <span>PARTNERS</span></h2>
+<p>Growing together with our partners.</p>
+</div>
 <div class="cards" id="sponsorsList"></div>
 <div id="sponsorsEmpty" class="sponsor-placeholder">🤝 Sponsors & Partners</div>
 </section>
@@ -143,17 +173,19 @@ nav.active{display:flex}.menu-btn{display:block}
 <a href="mailto:nextplayevents2026@gmail.com" class="btn">EMAIL US</a>
 </section>
 
-<!-- ADMIN LOGIN -->
+<!-- ADMIN PANEL -->
 <section id="adminArea">
 <div class="panel">
+
 <div id="loginBox">
 <h2>NEXTPLAY EVENTS — ADMIN LOGIN</h2>
 <p>Authorized administrator only.</p>
+
 <form id="loginForm">
-<label>Email</label>
+<label>Admin Email</label>
 <input class="field" id="adminEmail" type="email" value="nextplayevents2026@gmail.com" required>
 <label>Password</label>
-<input class="field" id="adminPassword" type="password" placeholder="Enter your Firebase password" required>
+<input class="field" id="adminPassword" type="password" placeholder="Firebase password" required>
 <button class="btn" type="submit">LOGIN</button>
 </form>
 <p id="loginStatus" class="status"></p>
@@ -163,8 +195,9 @@ nav.active{display:flex}.menu-btn{display:block}
 <h2>ADMIN DASHBOARD</h2>
 <p id="welcome"></p>
 <button class="btn" id="logoutBtn">LOGOUT</button>
+
 <div class="tabs">
-<button class="active" data-tab="events">Tournaments / Events</button>
+<button class="active" data-tab="tournaments">Tournaments</button>
 <button data-tab="teams">Teams</button>
 <button data-tab="players">Players</button>
 <button data-tab="matches">Matches / Results</button>
@@ -173,20 +206,31 @@ nav.active{display:flex}.menu-btn{display:block}
 </div>
 
 <form id="entryForm">
-<h3 id="formHeading">Add Tournament / Event</h3>
-<label>Title / Name</label>
-<input class="field" id="entryTitle" maxlength="100" required placeholder="Enter title">
+<h3 id="formHeading">Add Tournament</h3>
+
+<label>Name / Title</label>
+<input class="field" id="entryTitle" maxlength="100" required placeholder="Enter name">
+
 <label>Category / Type</label>
-<input class="field" id="entryCategory" maxlength="60" placeholder="Cricket, Football, eFootball...">
+<input class="field" id="entryCategory" maxlength="60" placeholder="Cricket / Football / eFootball">
+
 <label>Description / Details</label>
 <textarea class="field" id="entryDescription" rows="4" maxlength="3000" placeholder="Enter details"></textarea>
-<label>Date (optional)</label>
+
+<label>Date (Optional)</label>
 <input class="field" id="entryDate" type="date">
-<label>Image (optional — for Gallery, Teams, Sponsors)</label>
-<input class="field" id="entryImage" type="file" accept="image/jpeg,image/png,image/webp">
-<button class="btn" type="submit" id="saveBtn">SAVE</button>
+
+<label>Image URL (Optional)</label>
+<input class="field" id="entryImage" type="url" placeholder="Paste direct image URL here">
+
+<p style="color:#aaa;font-size:12px;margin-bottom:15px">
+Upload your photo to an image hosting website, copy its direct image link and paste it above. Use only images you have permission to publish.
+</p>
+
+<button class="btn" type="submit" id="saveBtn">SAVE RECORD</button>
 <p class="status" id="saveStatus"></p>
 </form>
+
 <h3>Existing Records</h3>
 <div id="recordsList"></div>
 </div>
@@ -199,18 +243,24 @@ nav.active{display:flex}.menu-btn{display:block}
 <p>Email: nextplayevents2026@gmail.com</p>
 <p>© 2026 NEXTPLAY EVENTS. All Rights Reserved.</p>
 <p>Powered by <strong>NEXTPLAY EVENTS</strong></p>
-<p style="margin-top:10px;font-size:11px">eFootball and PES are trademarks of their respective owners. NEXTPLAY ESPORTS is an independent community and is not affiliated with or endorsed by KONAMI.</p>
+<p style="margin-top:10px;font-size:11px">
+eFootball and PES are trademarks of their respective owners.
+NEXTPLAY ESPORTS is an independent community and is not affiliated with or endorsed by KONAMI.
+</p>
 </footer>
 
 <script>
-function toggleMenu(){document.getElementById("nav").classList.toggle("active")}
-function closeMenu(){document.getElementById("nav").classList.remove("active")}
+function toggleMenu(){
+document.getElementById("nav").classList.toggle("active");
+}
+function closeMenu(){
+document.getElementById("nav").classList.remove("active");
+}
 </script>
 
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-storage-compat.js"></script>
 
 <script>
 const firebaseConfig = {
@@ -224,186 +274,241 @@ const firebaseConfig = {
 };
 
 firebase.initializeApp(firebaseConfig);
+
 const auth = firebase.auth();
 const db = firebase.firestore();
-const storage = firebase.storage();
 
 const ADMIN_EMAIL = "nextplayevents2026@gmail.com";
-const collections = ["events","teams","players","matches","gallery","sponsors"];
-let currentCollection = "events";
+
+const collections = {
+  tournaments:"tournaments",
+  teams:"teams",
+  players:"players",
+  matches:"matches",
+  gallery:"gallery",
+  sponsors:"sponsors"
+};
+
+let currentCollection = "tournaments";
 let records = [];
 let unsubscribe = null;
 
 const $ = id => document.getElementById(id);
-const safe = value => String(value || "").replace(/[&<>"']/g, c =>
-  ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])
-);
 
-$("loginForm").addEventListener("submit", async e => {
-  e.preventDefault();
-  $("loginStatus").textContent = "Signing in...";
-  const email = $("adminEmail").value.trim().toLowerCase();
-  const password = $("adminPassword").value;
+function safe(value){
+ return String(value || "").replace(/[&<>"']/g,c=>({
+ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+ }[c]));
+}
 
-  if(email !== ADMIN_EMAIL){
-    $("loginStatus").textContent = "This email is not authorized.";
-    return;
-  }
-  try{
-    await auth.signInWithEmailAndPassword(email,password);
-  }catch(error){
-    $("loginStatus").textContent = error.message;
-  }
+function validImageURL(value){
+ if(!value)return true;
+ try{
+  const url = new URL(value);
+  return url.protocol === "https:";
+ }catch(e){
+  return false;
+ }
+}
+
+$("loginForm").addEventListener("submit",async e=>{
+ e.preventDefault();
+ $("loginStatus").textContent="Signing in...";
+
+ const email=$("adminEmail").value.trim().toLowerCase();
+ const password=$("adminPassword").value;
+
+ if(email!==ADMIN_EMAIL){
+  $("loginStatus").textContent="Unauthorized Admin!";
+  return;
+ }
+
+ try{
+  await auth.signInWithEmailAndPassword(email,password);
+ }catch(error){
+  $("loginStatus").textContent=error.message;
+ }
 });
 
-auth.onAuthStateChanged(user => {
-  const isAdmin = user && user.email &&
-    user.email.toLowerCase() === ADMIN_EMAIL;
+auth.onAuthStateChanged(user=>{
+ const isAdmin=!!user &&
+ user.email &&
+ user.email.toLowerCase()===ADMIN_EMAIL;
 
-  $("loginBox").classList.toggle("hidden",!!isAdmin);
-  $("dashboard").classList.toggle("hidden",!isAdmin);
+ $("loginBox").classList.toggle("hidden",isAdmin);
+ $("dashboard").classList.toggle("hidden",!isAdmin);
 
-  if(isAdmin){
-    $("welcome").textContent = "Logged in as " + user.email;
-    loadRecords();
-  }else{
-    if(unsubscribe){unsubscribe();unsubscribe=null;}
-    $("recordsList").innerHTML = "";
+ if(isAdmin){
+  $("welcome").textContent="Logged in as "+user.email;
+  loadRecords();
+ }else{
+  if(unsubscribe){
+   unsubscribe();
+   unsubscribe=null;
   }
+  records=[];
+  $("recordsList").innerHTML="";
+ }
 });
 
 $("logoutBtn").addEventListener("click",()=>auth.signOut());
 
 document.querySelectorAll("[data-tab]").forEach(button=>{
-  button.addEventListener("click",()=>{
-    currentCollection = button.dataset.tab;
-    document.querySelectorAll("[data-tab]").forEach(b=>b.classList.remove("active"));
-    button.classList.add("active");
-    $("formHeading").textContent = "Add " + currentCollection;
-    $("entryTitle").placeholder = "Enter " + currentCollection + " name";
-    $("entryImage").value = "";
-    $("saveStatus").textContent = "";
-    loadRecords();
-  });
+ button.addEventListener("click",()=>{
+  currentCollection=button.dataset.tab;
+
+  document.querySelectorAll("[data-tab]").forEach(b=>b.classList.remove("active"));
+  button.classList.add("active");
+
+  $("formHeading").textContent="Add "+currentCollection;
+  $("entryTitle").placeholder="Enter "+currentCollection+" name";
+  $("entryForm").reset();
+  $("saveStatus").textContent="";
+
+  loadRecords();
+ });
 });
 
 function loadRecords(){
-  if(unsubscribe){unsubscribe();unsubscribe=null;}
-  $("recordsList").textContent = "Loading...";
-  unsubscribe = db.collection(currentCollection)
-    .orderBy("createdAt","desc")
-    .limit(100)
-    .onSnapshot(snapshot=>{
-      records = snapshot.docs.map(doc=>({id:doc.id,...doc.data()}));
-      renderRecords();
-    },error=>{
-      $("recordsList").textContent = "Could not load records: " + error.message;
-    });
+ if(unsubscribe){
+  unsubscribe();
+  unsubscribe=null;
+ }
+
+ $("recordsList").textContent="Loading...";
+
+ unsubscribe=db.collection(collections[currentCollection])
+ .onSnapshot(snapshot=>{
+  records=snapshot.docs.map(doc=>({
+   id:doc.id,
+   ...doc.data()
+  }));
+
+  records.sort((a,b)=>{
+   const ta=a.createdAt?.toMillis?.() || 0;
+   const tb=b.createdAt?.toMillis?.() || 0;
+   return tb-ta;
+  });
+
+  renderRecords();
+ },error=>{
+  $("recordsList").textContent="Error: "+error.message;
+ });
+}
+
+function getTitle(item){
+ return item.title ||
+ item.tournamentName ||
+ item.name ||
+ item.playerName ||
+ "Untitled";
 }
 
 function renderRecords(){
-  if(!records.length){
-    $("recordsList").textContent = "No records added yet.";
-    return;
-  }
-  $("recordsList").innerHTML = records.map(item=>`
-    <div class="admin-item">
-      <strong>${safe(item.title)}</strong>
-      <p>${safe(item.category)}</p>
-      <p>${safe(item.description)}</p>
-      ${item.date ? `<p>${safe(item.date)}</p>` : ""}
-      ${item.imageUrl ? `<p><a style="color:#ff6674" href="${safe(item.imageUrl)}" target="_blank" rel="noopener">View image</a></p>` : ""}
-      <button class="btn" onclick="deleteRecord('${safe(item.id)}')">DELETE</button>
-    </div>
-  `).join("");
+ if(!records.length){
+  $("recordsList").textContent="No records found.";
+  return;
+ }
+
+ $("recordsList").innerHTML=records.map(item=>`
+  <div class="admin-item">
+   <strong>${safe(getTitle(item))}</strong>
+   <p>${safe(item.category)}</p>
+   <p>${safe(item.description)}</p>
+   ${item.date?`<p>Date: ${safe(item.date)}</p>`:""}
+   ${item.imageUrl?`<img src="${safe(item.imageUrl)}" alt="">`:""}
+   <br>
+   <button class="btn" onclick="deleteRecord('${safe(item.id)}')">DELETE</button>
+  </div>
+ `).join("");
 }
 
 $("entryForm").addEventListener("submit",async e=>{
-  e.preventDefault();
-  const user = auth.currentUser;
-  if(!user || user.email.toLowerCase() !== ADMIN_EMAIL){
-    $("saveStatus").textContent = "Admin login required.";
-    return;
-  }
+ e.preventDefault();
 
-  $("saveBtn").disabled = true;
-  $("saveStatus").textContent = "Saving...";
-  let imageUrl = "";
-  let imagePath = "";
+ const user=auth.currentUser;
 
-  try{
-    const file = $("entryImage").files[0];
-    if(file){
-      if(!["image/jpeg","image/png","image/webp"].includes(file.type))
-        throw new Error("Only JPG, PNG and WEBP images are allowed.");
-      if(file.size > 5*1024*1024)
-        throw new Error("Image must be 5 MB or smaller.");
+ if(!user || user.email.toLowerCase()!==ADMIN_EMAIL){
+  $("saveStatus").textContent="Admin login required.";
+  return;
+ }
 
-      const path = "uploads/" + Date.now() + "_" +
-        file.name.replace(/[^a-zA-Z0-9._-]/g,"_");
-      const ref = storage.ref(path);
-      await ref.put(file);
-      imageUrl = await ref.getDownloadURL();
-      imagePath = path;
-    }
+ const title=$("entryTitle").value.trim();
+ const imageUrl=$("entryImage").value.trim();
 
-    await db.collection(currentCollection).add({
-      title: $("entryTitle").value.trim(),
-      category: $("entryCategory").value.trim(),
-      description: $("entryDescription").value.trim(),
-      date: $("entryDate").value,
-      imageUrl,
-      imagePath,
-      createdAt: firebase.firestore.FieldValue.serverTimestamp(),
-      createdBy: user.uid
-    });
+ if(!validImageURL(imageUrl)){
+  $("saveStatus").textContent="Please enter a valid HTTPS image URL.";
+  return;
+ }
 
-    $("entryForm").reset();
-    $("saveStatus").textContent = "Saved successfully!";
-  }catch(error){
-    $("saveStatus").textContent = "Error: " + error.message;
-  }finally{
-    $("saveBtn").disabled = false;
-  }
+ $("saveBtn").disabled=true;
+ $("saveStatus").textContent="Saving...";
+
+ try{
+  const data={
+   title:title,
+   category:$("entryCategory").value.trim(),
+   description:$("entryDescription").value.trim(),
+   date:$("entryDate").value,
+   imageUrl:imageUrl,
+   createdAt:firebase.firestore.FieldValue.serverTimestamp(),
+   createdBy:user.uid
+  };
+
+  await db.collection(collections[currentCollection]).add(data);
+
+  $("entryForm").reset();
+  $("saveStatus").textContent="Successfully saved!";
+ }catch(error){
+  $("saveStatus").textContent="Error: "+error.message;
+ }finally{
+  $("saveBtn").disabled=false;
+ }
 });
 
 async function deleteRecord(id){
-  if(!confirm("Are you sure you want to delete this record?"))return;
-  try{
-    const item = records.find(r=>r.id===id);
-    await db.collection(currentCollection).doc(id).delete();
-    if(item && item.imagePath){
-      try{await storage.ref(item.imagePath).delete()}catch(e){}
-    }
-  }catch(error){
-    alert("Delete failed: " + error.message);
-  }
+ if(!confirm("Are you sure you want to delete this record?"))return;
+
+ try{
+  await db.collection(collections[currentCollection]).doc(id).delete();
+ }catch(error){
+  alert("Delete failed: "+error.message);
+ }
 }
 
 function renderPublic(collection,elementId,emptyId,type){
-  db.collection(collection).orderBy("createdAt","desc").limit(30)
-  .onSnapshot(snapshot=>{
-    const items=snapshot.docs.map(doc=>doc.data());
-    const element=$(elementId);
-    $(emptyId).classList.toggle("hidden",items.length>0);
-    if(!items.length){element.innerHTML="";return;}
+ db.collection(collection).onSnapshot(snapshot=>{
+  const items=snapshot.docs.map(doc=>doc.data());
+  const element=$(elementId);
 
-    element.innerHTML=items.map(item=>{
-      if(type==="gallery"){
-        return item.imageUrl ? `<a href="${safe(item.imageUrl)}" target="_blank" rel="noopener"><img src="${safe(item.imageUrl)}" alt="${safe(item.title)}" loading="lazy"></a>` : "";
-      }
-      return `<div class="${type==="events"?"event-box":"card"}">
-        ${item.imageUrl ? `<img src="${safe(item.imageUrl)}" alt="" style="width:100%;max-height:180px;object-fit:cover;border-radius:7px;margin-bottom:12px">` : ""}
-        <h3>${safe(item.title)}</h3>
-        <p>${safe(item.category)}</p>
-        <p>${safe(item.description)}</p>
-        ${item.date?`<p>${safe(item.date)}</p>`:""}
-      </div>`;
-    }).join("");
-  },error=>console.error(collection,error));
+  if(type==="gallery"){
+   const validItems=items.filter(item=>item.imageUrl);
+   $(emptyId).classList.toggle("hidden",validItems.length>0);
+
+   element.innerHTML=validItems.map(item=>`
+    <a href="${safe(item.imageUrl)}" target="_blank" rel="noopener">
+     <img src="${safe(item.imageUrl)}" alt="${safe(getTitle(item))}" loading="lazy">
+    </a>
+   `).join("");
+   return;
+  }
+
+  $(emptyId).classList.toggle("hidden",items.length>0);
+
+  element.innerHTML=items.map(item=>`
+   <div class="${type==="events"?"event-box":"card"}">
+    ${item.imageUrl?`<img src="${safe(item.imageUrl)}" alt="" style="width:100%;max-height:180px;object-fit:cover;border-radius:7px;margin-bottom:12px">`:""}
+    <h3>${safe(getTitle(item))}</h3>
+    <p>${safe(item.category)}</p>
+    <p>${safe(item.description)}</p>
+    ${item.date?`<p>${safe(item.date)}</p>`:""}
+    ${item.venue?`<p>Venue: ${safe(item.venue)}</p>`:""}
+   </div>
+  `).join("");
+ },error=>console.error("Public data error:",error));
 }
 
-renderPublic("events","eventsList","eventsList","events");
+renderPublic("tournaments","eventsList","eventsList","events");
 renderPublic("gallery","galleryList","galleryEmpty","gallery");
 renderPublic("sponsors","sponsorsList","sponsorsEmpty","sponsors");
 </script>
