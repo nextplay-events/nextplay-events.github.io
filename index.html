@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<meta name="description" content="NEXTPLAY EVENTS - Sports, Esports and Entertainment.">
+<title>NEXTPLAY EVENTS | Official Website</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{background:#101010;color:white;font-family:Arial,sans-serif;line-height:1.6}
+:root{--red:#ed2638;--card:#1b1b1b}
+header{background:#0c0c0c;border-bottom:1px solid #292929;padding:15px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
+.logo{font-size:23px;font-weight:900;letter-spacing:1px}
+.logo span{color:var(--red)}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:white;text-decoration:none;font-size:14px;font-weight:bold}
+nav a:hover{color:var(--red)}
+.menu-btn{display:none;background:none;color:white;border:0;font-size:28px}
+.hero{min-height:570px;padding:110px 8%;display:flex;align-items:center;background:linear-gradient(90deg,#101010 15%,rgba(16,16,16,.85) 65%,rgba(16,16,16,.65)),radial-gradient(circle at 85% 40%,#57111d,#101010 65%)}
+.hero-content{max-width:750px}
+.tag{color:var(--red);font-weight:bold;letter-spacing:3px;font-size:13px}
+.hero h1{font-size:clamp(42px,8vw,75px);line-height:1.08;margin:20px 0;font-weight:900}
+.hero h1 span,.section-title h2 span{color:var(--red)}
+.hero p{color:#ccc;font-size:17px;max-width:570px;margin-bottom:30px}
+.btn{display:inline-block;padding:13px 25px;background:var(--red);color:white;text-decoration:none;border-radius:5px;font-weight:bold;margin:5px;transition:.3s}
+.btn:hover{background:white;color:black}
+.btn-outline{background:transparent;border:1px solid white}
+section{padding:75px 7%}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:34px;font-weight:900}
+.section-title p{color:#aaa;margin-top:8px}
+.about,.events,.sponsors{background:#171717}
+.about{text-align:center}
+.about p{max-width:850px;margin:auto;color:#ccc}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid #303030;border-radius:12px;padding:30px 24px;transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:var(--red)}
+.emoji{font-size:42px;margin-bottom:15px}
+.card h3{font-size:21px;margin-bottom:12px}
+.card p{color:#aaa;font-size:14px;margin-bottom:18px}
+.card a{color:var(--red);text-decoration:none;font-weight:bold}
+.esports{background:radial-gradient(circle at top right,#29163c,#101010 60%)}
+.esports .card{border-color:#574078}
+.esports .card a{color:#c6a5ff}
+.event-box{background:#202020;border-left:4px solid var(--red);padding:22px;border-radius:6px}
+.event-box p{color:#aaa}
+.gallery-box,.sponsor-placeholder{padding:35px 15px;border:1px dashed #555;border-radius:10px;text-align:center;color:#aaa}
+.contact{text-align:center;background:#151515}
+.contact p{color:#bbb;margin:12px auto 25px;max-width:600px}
+footer{padding:30px 6%;background:#080808;text-align:center;color:#888;font-size:13px}
+footer strong{color:var(--red)}
+@media(max-width:850px){
+nav{display:none;position:absolute;top:65px;left:0;width:100%;background:#151515;flex-direction:column;padding:25px;border-bottom:1px solid #333}
+nav.active{display:flex}
+.menu-btn{display:block}
+.hero{min-height:500px;padding:90px 7%}
+section{padding:60px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">NEXTPLAY<span> EVENTS</span></div>
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+<nav id="nav">
+<a href="#home" onclick="closeMenu()">Home</a>
+<a href="#about" onclick="closeMenu()">About</a>
+<a href="#sports" onclick="closeMenu()">Sports</a>
+<a href="#esports" onclick="closeMenu()">Esports</a>
+<a href="#events" onclick="closeMenu()">Events</a>
+<a href="#gallery" onclick="closeMenu()">Gallery</a>
+<a href="#sponsors" onclick="closeMenu()">Sponsors</a>
+<a href="#contact" onclick="closeMenu()">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="tag">SPORTS • ESPORTS • ENTERTAINMENT</div>
+<h1>PLAY BIG.<br><span>MAKE HISTORY.</span></h1>
+<p>Welcome to NEXTPLAY EVENTS. Your destination for exciting sports tournaments, competitive gaming and unforgettable experiences.</p>
+<a href="#events" class="btn">EXPLORE EVENTS</a>
+<a href="#contact" class="btn btn-outline">CONTACT US</a>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="section-title">
+<h2>ABOUT <span>US</span></h2>
+<p>One Brand. Multiple Experiences.</p>
+</div>
+<p>NEXTPLAY EVENTS is an emerging sports, esports and entertainment event brand built around competition, teamwork and community. From football and cricket tournaments to competitive eFootball gaming, we bring players and fans together through exciting events and memorable experiences.</p>
+</section>
+
+<section id="sports">
+<div class="section-title">
+<h2>SPORTS <span>DIVISION</span></h2>
+<p>Passion. Competition. Champions.</p>
+</div>
+<div class="cards">
+<div class="card">
+<div class="emoji">⚽</div>
+<h3>Football Tournaments</h3>
+<p>Competitive football tournaments, team battles and exciting turf events.</p>
+<a href="#events">Explore Events →</a>
+</div>
+<div class="card">
+<div class="emoji">🏏</div>
+<h3>Cricket Tournaments</h3>
+<p>Cricket competitions, exciting matches and community sporting events.</p>
+<a href="#events">Explore Events →</a>
+</div>
+</div>
+</section>
+
+<section class="esports" id="esports">
+<div class="section-title">
+<h2>NEXTPLAY <span>ESPORTS</span></h2>
+<p>Gaming Division of NEXTPLAY EVENTS</p>
+</div>
+<div class="cards">
+<div class="card">
+<div class="emoji">🎮</div>
+<h3>eFootball PES Community</h3>
+<p>A competitive gaming community bringing eFootball and PES players together.</p>
+<a href="#events">Discover More →</a>
+</div>
+<div class="card">
+<div class="emoji">🏆</div>
+<h3>Auction Tournaments</h3>
+<p>Exciting auction-based gaming tournaments, team building and competitive battles.</p>
+<a href="#events">Discover More →</a>
+</div>
+<div class="card">
+<div class="emoji">📊</div>
+<h3>Rankings & Results</h3>
+<p>Tournament standings, match results, player performances and rankings.</p>
+<a href="#events">Discover More →</a>
+</div>
+</div>
+</section>
+
+<section class="events" id="events">
+<div class="section-title">
+<h2>OUR <span>EVENTS</span></h2>
+<p>Discover the NEXTPLAY experience.</p>
+</div>
+<div class="cards">
+<div class="event-box"><h3>⚽ Football Events</h3><p>Tournaments and football competitions.</p></div>
+<div class="event-box"><h3>🏏 Cricket Events</h3><p>Cricket tournaments and sporting action.</p></div>
+<div class="event-box"><h3>🎮 NEXTPLAY ESPORTS</h3><p>eFootball PES community tournaments.</p></div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="section-title">
+<h2>EVENT <span>GALLERY</span></h2>
+<p>Moments, memories and achievements.</p>
+</div>
+<div class="gallery-box">
+<h3>📸 Our Event Gallery</h3>
+<p>Tournament photographs, team posters and event highlights will be showcased here.</p>
+</div>
+</section>
+
+<section class="sponsors" id="sponsors">
+<div class="section-title">
+<h2>OUR <span>PARTNERS</span></h2>
+<p>Growing together with our partners.</p>
+</div>
+<div class="sponsor-placeholder">
+<h3>🤝 Sponsors & Partners</h3>
+<p>Official sponsor logos and partner details coming soon.</p>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="section-title">
+<h2>LET'S <span>CONNECT</span></h2>
+</div>
+<p>Want to participate in our tournaments, collaborate with us or become a sponsor? Get in touch with NEXTPLAY EVENTS.</p>
+<a href="mailto:nextplayevents2026@gmail.com" class="btn">EMAIL US</a>
+</section>
+
+<footer>
+<div class="logo">NEXTPLAY<span> EVENTS</span></div>
+<p>SPORTS • ESPORTS • ENTERTAINMENT</p>
+<p>Email: nextplayevents2026@gmail.com</p>
+<p>© 2026 NEXTPLAY EVENTS. All Rights Reserved.</p>
+<p>Powered by <strong>NEXTPLAY EVENTS</strong></p>
+<p style="margin-top:10px;font-size:11px">
+eFootball and PES are trademarks of their respective owners.
+NEXTPLAY ESPORTS is an independent community and is not affiliated with or endorsed by KONAMI.
+</p>
+</footer>
+
+<script>
+function toggleMenu(){
+document.getElementById("nav").classList.toggle("active");
+}
+function closeMenu(){
+document.getElementById("nav").classList.remove("active");
+}
+</script>
+</body>
+</html>
